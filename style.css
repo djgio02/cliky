@@ -1,0 +1,52 @@
+
+body {
+  font-family: 'Fustat', sans-serif;
+  margin: 0;
+  background-color: #fef3dc;
+  color: #333;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f28d35;
+  padding: 1em;
+}
+.logo {
+  height: 50px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1em;
+}
+nav a {
+  text-decoration: none;
+  color: #fff;
+}
+.hero {
+  text-align: center;
+  padding: 4em 1em;
+}
+.cta {
+  display: inline-block;
+  background: #2084b9;
+  color: #fff;
+  padding: 1em 2em;
+  text-decoration: none;
+  border-radius: 8px;
+}
+.info, .cliky-section, .resources, .contact-form {
+  padding: 2em;
+}
+footer {
+  background: #f28d35;
+  text-align: center;
+  padding: 1em;
+  margin-top: 2em;
+}
+.socials a {
+  margin: 0 0.5em;
+  color: white;
+  text-decoration: none;
+}
